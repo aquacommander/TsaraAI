@@ -259,14 +259,6 @@ See `LICENSE.txt` for more information.
 
 
 
-<!-- CONTACT -->
-## Contact
-
-OURAHMA Maroua - [@Website](https://maroua-ourahma.netlify.app/) - marouaourahma@gmail.com
-
-Project Link: [https://github.com/ourahma/TsaraIA](https://github.com/ourahma/TsaraIA)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 
